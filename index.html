@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aventura Financeira</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="hero-section">
+            <div class="hero-content">
+                <h1>🏆 Sua Jornada de Conquistas 🏆</h1>
+                <p class="hero-subtitle">Transforme seus sonhos em realidade, uma conquista por vez</p>
+                
+                <div class="meta-principal">
+                    <div class="meta-card">
+                        <div class="meta-info">
+                            <span class="meta-label">💰 Total Guardado</span>
+                            <span id="valor-guardado-hero" class="meta-valor-principal">R$ 0,00</span>
+                        </div>
+                        <div class="meta-info">
+                            <span class="meta-label">🎯 Meta Total</span>
+                            <span id="meta-total-hero" class="meta-valor">R$ 0,00</span>
+                        </div>
+                        <div class="meta-info">
+                            <span class="meta-label">⏳ Falta Conquistar</span>
+                            <span id="meta-restante-hero" class="meta-valor">R$ 0,00</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                        <span id="progress-percentage" class="progress-text">0%</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="tabs">
+            <button id="tab-poupanca" class="tab-button active">
+                <span class="tab-icon">💎</span>
+                Sua Poupança
+            </button>
+            <button id="tab-conquistas" class="tab-button">
+                <span class="tab-icon">🏆</span>
+                Lista de Troféus
+            </button>
+        </div>
+
+        <div id="secao-poupanca" class="tab-content active">
+            <h2>💎 Seu Tesouro Guardado</h2>
+            
+            <div class="saldo-section">
+                <div class="saldo-card">
+                    <div class="saldo-info">
+                        <p class="saldo-label">Total Guardado:</p>
+                        <p id="valor-guardado" class="valor-principal">R$ 0,00</p>
+                    </div>
+                    <div class="saldo-icon">💰</div>
+                </div>
+            </div>
+            
+            <div class="resumo-metas">
+                <div class="meta-item">
+                    <span class="meta-icon">🎯</span>
+                    <div class="meta-details">
+                        <span class="meta-title">Meta Inicial</span>
+                        <span id="meta-inicial-poupanca" class="valor-resumo">R$ 0,00</span>
+                    </div>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-icon">⏳</span>
+                    <div class="meta-details">
+                        <span class="meta-title">Falta para a Conquista</span>
+                        <span id="meta-restante-poupanca" class="valor-resumo">R$ 0,00</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="painel-controle">
+                <h3>💸 Gerenciar Valores</h3>
+                <div class="input-group">
+                    <div class="input-container">
+                        <span class="input-icon">R$</span>
+                        <input type="number" id="valor-transacao" placeholder="Digite o valor" step="0.01">
+                    </div>
+                    <button id="btn-adicionar" class="btn btn-adicionar">
+                        <span class="btn-icon">➕</span>
+                        Adicionar
+                    </button>
+                    <button id="btn-retirar" class="btn btn-retirar">
+                        <span class="btn-icon">➖</span>
+                        Retirar
+                    </button>
+                </div>
+                
+                <div class="historico-section">
+                    <h3>📜 Histórico da Jornada</h3>
+                    <div class="historico-container">
+                        <ul id="historico-transacoes"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="secao-conquistas" class="tab-content">
+            <h2>🏆 Próximos Troféus</h2>
+            
+            <div class="filtros-section">
+                <div class="filtro-buttons">
+                    <button id="filtro-todos" class="filtro-btn active">Todos</button>
+                    <button id="filtro-pendentes" class="filtro-btn">Pendentes</button>
+                    <button id="filtro-conquistados" class="filtro-btn">Conquistados</button>
+                </div>
+            </div>
+            
+            <div id="lista-produtos"></div>
+
+            <div class="summary">
+                <div class="summary-item">
+                    <span class="summary-icon">🎯</span>
+                    <div class="summary-details">
+                        <span class="summary-label">Meta Inicial:</span>
+                        <span id="meta-inicial" class="valor-resumo">R$ 0,00</span>
+                    </div>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-icon">⏳</span>
+                    <div class="summary-details">
+                        <span class="summary-label">Falta para Concluir a Jornada:</span>
+                        <span id="meta-restante" class="valor-resumo">R$ 0,00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
